@@ -1,0 +1,11 @@
+id = "adonisjs-routes-goto"
+name = "AdonisJS Routes Goto"
+description = "Go to Definition support for AdonisJS routes."
+version = "0.2.0"
+schema_version = 1
+authors = ["Wonjin Choi <dwon97@gmail.com>"]
+repository = "https://github.com/wjchoi87-zed-extensions/zed-adonisjs-routes-goto"
+
+[language_servers.adonisjs-routes-goto]
+name = "AdonisJS Routes Goto"
+languages = ["TypeScript", "JavaScript"]
