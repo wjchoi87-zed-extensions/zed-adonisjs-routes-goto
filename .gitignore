@@ -1,4 +1,5 @@
 target/
+extension.wasm
 Cargo.lock
 .DS_Store
 *.tmp
